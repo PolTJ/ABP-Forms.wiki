@@ -2,7 +2,7 @@ FLOWCHART:
 ![wireframe](https://user-images.githubusercontent.com/73888203/213137350-26fe9b1a-210c-419d-89d2-db7f1143d428.png)
 
 COLOR PALETTE:
-![image](https://user-images.githubusercontent.com/73888203/213137861-40efa5d9-ee17-4b75-b33d-20d61598c34c.png)
+![image](https://user-images.githubusercontent.com/73888203/213387056-d2c926e7-6d40-462c-a584-5de60b36494a.png)
 
 HEADER & FOOTER:
 
